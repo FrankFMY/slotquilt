@@ -4,11 +4,13 @@ A repair needs a worker and one of two bays for 30 continuous minutes.
 When can it start? In this example both bays are occupied from 09:30 to
 10:00. The worker and a bay are free for the full job at **09:00** and **10:00**.
 
-[Install from source](#run-from-source) · [npm](https://www.npmjs.com/package/@frankfmy/slotquilt) · [MIT](https://github.com/FrankFMY/slotquilt/blob/main/LICENSE)
+[Build from source](#run-from-source) · [Release v0.1.0](https://github.com/FrankFMY/slotquilt/releases/tag/v0.1.0) · [MIT](https://github.com/FrankFMY/slotquilt/blob/main/LICENSE)
 
 ```sh
-npm install @frankfmy/slotquilt
+npm install https://github.com/FrankFMY/slotquilt/releases/download/v0.1.0/frankfmy-slotquilt-0.1.0.tgz
 ```
+
+This installs `@frankfmy/slotquilt` from the [GitHub release](https://github.com/FrankFMY/slotquilt/releases/tag/v0.1.0). The pinned archive is ready to use; there is no build step in your application. To verify the download separately, compare its SHA-256 with `SHA256SUMS` on the release page.
 
 ```js
 import { shift, slots } from '@frankfmy/slotquilt';
